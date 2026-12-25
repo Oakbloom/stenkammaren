@@ -1,18 +1,25 @@
 # Stenkammaren (Stone Chamber)
 
-Realistic 3D chess in a torchlit chamber deep underground, where stone statues grind across the floor and crush each other to rubble. For Windows, free, works offline, in English and Swedish.
+Realistic 3D chess in a torchlit chamber deep underground, where stone statues grind across the floor and crush each other to rubble. For Windows and Linux, free, works offline, in English and Swedish.
 
 ![The chamber](img/board.jpg)
 
 **[Download for Windows](https://github.com/Oakbloom/stenkammaren/releases/latest/download/Stenkammaren-Setup.exe)** (about 130 MB, 64-bit Windows 10 or 11)
 
+**Download for Linux:** [Fedora (.rpm)](https://github.com/Oakbloom/stenkammaren/releases/download/v1.1.0/Stenkammaren-1.1.0.x86_64.rpm) or [other systems (.AppImage)](https://github.com/Oakbloom/stenkammaren/releases/download/v1.1.0/Stenkammaren-1.1.0-x86_64.AppImage) (about 130 MB, 64-bit)
+
 There is also a [simpler 2D version that runs in the browser](https://www.oakbloom.se/#arcade/stenkammaren).
 
-## Install
+## Install on Windows
 
 1. Download and open `Stenkammaren-Setup.exe`.
 2. Windows may warn about an unknown publisher, because the installer is not signed. Choose **More info**, then **Run anyway**.
 3. No administrator rights are needed. Remove it like any other app in Windows Settings.
+
+## Install on Linux
+
+- **Fedora:** run `sudo dnf install ./Stenkammaren-1.1.0.x86_64.rpm` in the download folder. The package is not signed, so add `--nogpgcheck` if dnf asks for a signature. Remove it with `sudo dnf remove stenkammaren`.
+- **Other systems:** run `chmod +x Stenkammaren-1.1.0-x86_64.AppImage` and open the file. It has only been tested on Fedora so far.
 
 ## Graphics
 
