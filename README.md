@@ -4,7 +4,7 @@ Realistic 3D chess in a torchlit chamber deep underground, where stone statues g
 
 ![The chamber](img/board.jpg)
 
-**[Download for Windows](https://github.com/Oakbloom/stenkammaren/releases/latest/download/Stenkammaren-Setup.exe)** (about 128 MB, 64-bit Windows 10 or 11)
+**[Download for Windows](https://github.com/Oakbloom/stenkammaren/releases/latest/download/Stenkammaren-Setup.exe)** (about 130 MB, 64-bit Windows 10 or 11)
 
 There is also a [lighter version that runs in the browser](https://www.oakbloom.se/#arcade/stenkammaren).
 
